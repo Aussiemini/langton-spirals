@@ -1,0 +1,108 @@
+base 9977 -178,-119 -58,-177 98,-38 -49,110 -101,23 72,-23 91,6
+placements=160794 replayed=3400 never_read=157394 unresolved=0 suffix_steps=26718256
+best -161,-133 T=108657 shift=2,-2
+base 9977 -151,-141 -58,-177 98,-38 -49,110 -101,23 72,-23 91,6
+placements=160794 replayed=3400 never_read=157394 unresolved=0 suffix_steps=26532400
+best -149,-130 T=132195 shift=-2,2
+base 9977 -151,-141 -178,-119 98,-38 -49,110 -101,23 72,-23 91,6
+placements=160794 replayed=3400 never_read=157394 unresolved=0 suffix_steps=27421744
+best -149,-130 T=761850 shift=2,-2
+base 9977 -151,-141 -178,-119 -58,-177 -49,110 -101,23 72,-23 91,6
+placements=160794 replayed=3400 never_read=157394 unresolved=0 suffix_steps=27615280
+best -149,-130 T=884299 shift=2,-2
+base 9977 -151,-141 -178,-119 -58,-177 98,-38 -101,23 72,-23 91,6
+placements=160794 replayed=3400 never_read=157394 unresolved=0 suffix_steps=27902768
+best -149,-130 T=1130351 shift=-2,2
+base 9977 -151,-141 -178,-119 -58,-177 98,-38 -49,110 72,-23 91,6
+placements=160794 replayed=3400 never_read=157394 unresolved=0 suffix_steps=28206128
+best -149,-130 T=1526378 shift=-2,2
+base 9977 -151,-141 -178,-119 -58,-177 98,-38 -49,110 -101,23 91,6
+placements=160794 replayed=3400 never_read=157394 unresolved=0 suffix_steps=28532528
+best -149,-130 T=1766310 shift=-2,2
+base 9977 -151,-141 -178,-119 -58,-177 98,-38 -49,110 -101,23 72,-23
+placements=160794 replayed=3400 never_read=157394 unresolved=0 suffix_steps=29146672
+best -149,-130 T=2374223 shift=2,-2
+base 82797 -149,-130 -58,-177 98,-38 -49,110 -101,23 72,-23 91,6
+placements=160794 replayed=10857 never_read=149937 unresolved=0 suffix_steps=191637018
+best -165,-106 T=233035 shift=2,2
+base 55735 -149,-130 -178,-119 98,-38 -49,110 -101,23 72,-23 91,6
+placements=160794 replayed=6542 never_read=154252 unresolved=0 suffix_steps=109609003
+best -151,-141 T=761850 shift=2,-2
+base 55735 -149,-130 -178,-119 -58,-177 -49,110 -101,23 72,-23 91,6
+placements=160794 replayed=6542 never_read=154252 unresolved=0 suffix_steps=109898795
+best -151,-141 T=884299 shift=2,-2
+base 55735 -149,-130 -178,-119 -58,-177 98,-38 -101,23 72,-23 91,6
+placements=160794 replayed=6542 never_read=154252 unresolved=0 suffix_steps=110207275
+best -151,-141 T=1130351 shift=-2,2
+base 55735 -149,-130 -178,-119 -58,-177 98,-38 -49,110 72,-23 91,6
+placements=160794 replayed=6542 never_read=154252 unresolved=0 suffix_steps=110510635
+best -151,-141 T=1526378 shift=-2,2
+base 55735 -149,-130 -178,-119 -58,-177 98,-38 -49,110 -101,23 91,6
+placements=160794 replayed=6542 never_read=154252 unresolved=0 suffix_steps=110837035
+best -151,-141 T=1766310 shift=-2,2
+base 55735 -149,-130 -178,-119 -58,-177 98,-38 -49,110 -101,23 72,-23
+placements=160794 replayed=6542 never_read=154252 unresolved=0 suffix_steps=111441707
+best -151,-141 T=2374223 shift=2,-2
+base 132195 -149,-130 -151,-141 98,-38 -49,110 -101,23 72,-23 91,6
+placements=160794 replayed=13804 never_read=146990 unresolved=0 suffix_steps=423456701
+best -178,-119 T=761850 shift=2,-2
+base 132195 -149,-130 -151,-141 -58,-177 -49,110 -101,23 72,-23 91,6
+placements=160794 replayed=13804 never_read=146990 unresolved=0 suffix_steps=424425405
+best -178,-119 T=884299 shift=2,-2
+base 132195 -149,-130 -151,-141 -58,-177 98,-38 -101,23 72,-23 91,6
+placements=160794 replayed=13804 never_read=146990 unresolved=0 suffix_steps=424501437
+best -178,-119 T=1130351 shift=-2,2
+base 132195 -149,-130 -151,-141 -58,-177 98,-38 -49,110 72,-23 91,6
+placements=160794 replayed=13804 never_read=146990 unresolved=0 suffix_steps=424407229
+best -178,-119 T=1526378 shift=-2,2
+base 132195 -149,-130 -151,-141 -58,-177 98,-38 -49,110 -101,23 91,6
+placements=160794 replayed=13804 never_read=146990 unresolved=0 suffix_steps=425347261
+best -178,-119 T=1766310 shift=-2,2
+base 132195 -149,-130 -151,-141 -58,-177 98,-38 -49,110 -101,23 72,-23
+placements=160794 replayed=13804 never_read=146990 unresolved=0 suffix_steps=425929661
+best -178,-119 T=2374223 shift=2,-2
+base 761850 -149,-130 -151,-141 -178,-119 -49,110 -101,23 72,-23 91,6
+placements=160794 replayed=37811 never_read=122983 unresolved=0 suffix_steps=2446141969
+best -65,-170 T=988079 shift=-2,-2
+base 761850 -149,-130 -151,-141 -178,-119 98,-38 -101,23 72,-23 91,6
+placements=160794 replayed=37811 never_read=122983 unresolved=0 suffix_steps=2446332433
+best -58,-177 T=1130351 shift=-2,2
+base 761850 -149,-130 -151,-141 -178,-119 98,-38 -49,110 72,-23 91,6
+placements=160794 replayed=37811 never_read=122983 unresolved=0 suffix_steps=2426224657
+best -58,-177 T=1526378 shift=-2,2
+base 761850 -149,-130 -151,-141 -178,-119 98,-38 -49,110 -101,23 91,6
+placements=160794 replayed=37811 never_read=122983 unresolved=0 suffix_steps=2446342929
+best -58,-177 T=1766310 shift=-2,2
+base 761850 -149,-130 -151,-141 -178,-119 98,-38 -49,110 -101,23 72,-23
+placements=160794 replayed=37811 never_read=122983 unresolved=0 suffix_steps=2445509137
+best -58,-177 T=2374223 shift=2,-2
+base 884299 -149,-130 -151,-141 -178,-119 -58,-177 -101,23 72,-23 91,6
+placements=160794 replayed=42576 never_read=118218 unresolved=0 suffix_steps=2912890365
+best -14,-104 T=1147872 shift=2,-2
+base 884299 -149,-130 -151,-141 -178,-119 -58,-177 -49,110 72,-23 91,6
+placements=160794 replayed=42576 never_read=118218 unresolved=0 suffix_steps=2892846589
+best 98,-38 T=1526378 shift=-2,2
+base 884299 -149,-130 -151,-141 -178,-119 -58,-177 -49,110 -101,23 91,6
+placements=160794 replayed=42576 never_read=118218 unresolved=0 suffix_steps=2913897981
+best 98,-38 T=1766310 shift=-2,2
+base 884299 -149,-130 -151,-141 -178,-119 -58,-177 -49,110 -101,23 72,-23
+placements=160794 replayed=42576 never_read=118218 unresolved=0 suffix_steps=2912938493
+best 98,-38 T=2374223 shift=2,-2
+base 1130351 -149,-130 -151,-141 -178,-119 -58,-177 98,-38 72,-23 91,6
+placements=160794 replayed=49938 never_read=110856 unresolved=0 suffix_steps=3732988926
+best 3,54 T=1534661 shift=2,2
+base 1130351 -149,-130 -151,-141 -178,-119 -58,-177 98,-38 -101,23 91,6
+placements=160794 replayed=49938 never_read=110856 unresolved=0 suffix_steps=3755437310
+best -49,110 T=1766310 shift=-2,2
+base 1130351 -149,-130 -151,-141 -178,-119 -58,-177 98,-38 -101,23 72,-23
+placements=160794 replayed=49938 never_read=110856 unresolved=0 suffix_steps=3752311550
+best -49,110 T=2374223 shift=2,-2
+base 1526378 -149,-130 -151,-141 -178,-119 -58,-177 98,-38 -49,110 91,6
+placements=160794 replayed=61688 never_read=99106 unresolved=0 suffix_steps=5421823037
+best -79,4 T=1883116 shift=-2,2
+base 1526378 -149,-130 -151,-141 -178,-119 -58,-177 98,-38 -49,110 72,-23
+placements=160794 replayed=61688 never_read=99106 unresolved=0 suffix_steps=5424986429
+best -101,23 T=2374223 shift=2,-2
+base 1766310 -149,-130 -151,-141 -178,-119 -58,-177 98,-38 -49,110 -101,23
+placements=160794 replayed=66789 never_read=94005 unresolved=0 suffix_steps=6323014340
+best 72,-23 T=2374223 shift=2,-2

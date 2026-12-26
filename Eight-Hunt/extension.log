@@ -1,0 +1,6 @@
+base 2202920 -149,-130 -151,-141 -178,-119 -38,-197 -4,-108 85,-98 -59,86
+placements=160794 replayed=67826 never_read=92968 unresolved=0 suffix_steps=7357497956
+best -187,-198 T=2342066 shift=2,-2
+base 1811983 -149,-130 -151,-141 -178,-119 -59,-158 -118,-198 -37,24 -25,43
+placements=160794 replayed=58261 never_read=102533 unresolved=0 suffix_steps=5797226397
+best -12,79 T=2622403 shift=2,2

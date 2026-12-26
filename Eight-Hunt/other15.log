@@ -1,0 +1,45 @@
+base 2086897 -149,-130 -151,-141 -178,-119 -43,-182 -43,-154 -44,27 -92,12
+placements=160794 replayed=62934 never_read=97860 unresolved=0 suffix_steps=6249876385
+best 123,-74 T=2414864 shift=-2,2
+base 2084046 -149,-130 -151,-141 -178,-119 -77,-185 -14,-132 -194,-67 -20,74
+placements=160794 replayed=67689 never_read=93105 unresolved=0 suffix_steps=6596858069
+best 61,-175 T=2436936 shift=2,-2
+base 2063934 -149,-130 -151,-141 -178,-119 -77,-185 -1,-146 15,-119 45,-9
+placements=160794 replayed=56222 never_read=104572 unresolved=0 suffix_steps=5689182312
+best -20,-186 T=2433196 shift=-2,2
+base 2052599 -149,-130 -151,-141 -178,-119 -100,-189 -5,-108 -32,17 -185,6
+placements=160794 replayed=62815 never_read=97979 unresolved=0 suffix_steps=6378482983
+best 74,-96 T=2304634 shift=2,2
+base 2048088 -149,-130 -151,-141 -178,-119 -77,-185 -8,-139 38,-69 34,-100
+placements=160794 replayed=62714 never_read=98080 unresolved=0 suffix_steps=6052771886
+best -99,-15 T=2309719 shift=2,-2
+base 2043905 -149,-130 -151,-141 -178,-119 -43,-182 -43,-154 -68,16 -25,-170
+placements=160794 replayed=58446 never_read=102348 unresolved=0 suffix_steps=5956191872
+best 29,-102 T=2261674 shift=2,2
+base 2038549 -149,-130 -151,-141 -178,-119 -77,-185 -8,-139 60,-73 -183,-182
+placements=160794 replayed=63310 never_read=97484 unresolved=0 suffix_steps=6223170222
+best -83,1 T=2289945 shift=2,2
+base 2031354 -149,-130 -151,-141 -178,-119 -94,-196 -78,-196 -70,-185 -59,134
+placements=160794 replayed=59315 never_read=101479 unresolved=0 suffix_steps=6514967060
+best 54,-66 T=2327318 shift=-2,2
+base 2030362 -149,-130 -151,-141 -178,-119 -94,-196 -78,-196 -70,-185 -70,139
+placements=160794 replayed=59197 never_read=101597 unresolved=0 suffix_steps=6593532189
+best -119,53 T=2361732 shift=-2,2
+base 2028358 -149,-130 -151,-141 -178,-119 -153,-188 41,-47 -63,10 -30,62
+placements=160794 replayed=59316 never_read=101478 unresolved=0 suffix_steps=5716554453
+best 19,-180 T=2601745 shift=2,-2
+base 2024424 -149,-130 -151,-141 -178,-119 -43,-182 -43,-154 -44,27 47,-65
+placements=160794 replayed=57783 never_read=103011 unresolved=0 suffix_steps=5832061410
+best -198,-175 T=2289355 shift=-2,-2
+base 2013732 -149,-130 -151,-141 -178,-119 -153,-188 39,-50 46,-9 -124,20
+placements=160794 replayed=56478 never_read=104316 unresolved=0 suffix_steps=5267537931
+best -187,-192 T=2549985 shift=-2,-2
+base 2008192 -149,-130 -151,-141 -178,-119 -77,-185 -14,-132 -194,-67 -4,82
+placements=160794 replayed=62436 never_read=98358 unresolved=0 suffix_steps=6306348592
+best -3,-169 T=2312641 shift=-2,-2
+base 2005035 -149,-130 -151,-141 -178,-119 -77,-185 5,-144 -27,81 32,56
+placements=160794 replayed=67423 never_read=93371 unresolved=0 suffix_steps=7235162607
+best -102,8 T=2289007 shift=2,2
+base 2002683 -149,-130 -151,-141 -178,-119 -77,-185 -14,-132 -194,-67 32,-143
+placements=160794 replayed=56086 never_read=104708 unresolved=0 suffix_steps=5351509240
+best 46,-117 T=2218763 shift=-2,2
