@@ -1,0 +1,6 @@
+511 branches=1902 nodes=766902784 edges=0 min=11 branch=209 depth=202 pose=(0,0) heading=0 [(2,-2), (3,-2), (-2,1), (3,4), (4,4), (5,5), (2,7), (4,7), (5,8), (4,11), (3,14)]
+past origin nodes=264 best=9 branch=-1 depth=0 pose=(0,0) heading=0 [(-2,1), (3,4), (4,4), (5,5), (2,7), (4,7), (5,8), (4,11), (3,14)]
+1663 branches=1900 nodes=753176072 edges=0 min=11 branch=209 depth=202 pose=(0,0) heading=0 [(2,-2), (3,-2), (-2,1), (3,4), (4,4), (5,5), (2,7), (4,7), (5,8), (6,11), (7,11)]
+past origin nodes=264 best=9 branch=-1 depth=0 pose=(0,0) heading=0 [(-2,1), (3,4), (4,4), (5,5), (2,7), (4,7), (5,8), (6,11), (7,11)]
+6271 branches=1901 nodes=761304222 edges=0 min=11 branch=209 depth=202 pose=(0,0) heading=0 [(2,-2), (3,-2), (-2,1), (3,4), (4,4), (5,5), (2,7), (4,7), (5,8), (5,10), (5,14)]
+past origin nodes=264 best=9 branch=-1 depth=0 pose=(0,0) heading=0 [(-2,1), (3,4), (4,4), (5,5), (2,7), (4,7), (5,8), (5,10), (5,14)]

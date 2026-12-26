@@ -1,0 +1,6 @@
+match 9 at 240 true
+0 cut 400 depth 640 end 12000 nodes 20615461 minimum 9
+match 9 at 240 true
+1 cut 400 depth 640 end 12000 nodes 21268739 minimum 9
+match 9 at 240 true
+2 cut 400 depth 640 end 12000 nodes 24771666 minimum 9
