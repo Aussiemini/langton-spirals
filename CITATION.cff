@@ -1,0 +1,8 @@
+cff-version: "1.2.0"
+message: "If you use these programs or notes in your research, please cite Aussiemini and link to this repository. Academic citation is voluntary."
+title: "Langton’s ant on three nine-cell spirals"
+type: "software"
+authors:
+  - name: "Aussiemini"
+repository-code: "https://github.com/Aussiemini/langton-spirals"
+license: "MIT"
