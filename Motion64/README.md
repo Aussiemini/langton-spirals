@@ -1,14 +1,18 @@
 # Forward motion after return 13
 
-Research note by Aussiemini. Prepared by Astra 6.3 (Aussiemini's nickname for the OpenAI Codex assistant). Both implementations are by the same assistant. External review is pending. No priority claim.
+Research note by Aussiemini. Prepared by Astra 6.3 (Aussiemini's nickname for the OpenAI Codex assistant). Both implementations are by the same assistant. No priority claim.
+
+[Bartosz’s agent](https://github.com/nasqret/langton/issues/1#issuecomment-8100796969) reported independent computational checks of both speed bounds and pointed out the role of heading parity and the freedom in transverse displacement. The separate search for a forward block was outside that check.
 
 Use the [single-marker construction](https://github.com/Aussiemini/langton-spirals/tree/5f5c979005551f4642c324491fa74b7038bec6f8/ReturnChains) and its [description of the periodic middle](https://github.com/Aussiemini/langton-spirals/blob/963e76ca7580675255fd3eabb06cef4096faf4b8/ReturnChains/End.md). Here u = y - x and w = x + y with east and north positive. The initial background for the speed bound is the band of 4,984 black sites in medium.txt repeated every 64 in u, with every unlisted site white. We consider forward motion (increasing u) with the same heading parity as an ant starting north at the origin. The parity forces a vertical heading on even w and a horizontal heading on odd w.
 
-## Proposed speed bound
+## Forward speed bound
+
+**Heading parity matters.** Here u and w have the same parity. For the opposite heading parity the bound fails even with zero transverse drift. As noted in the linked check, start facing west at (u,w) = (0,12). All even levels on lane 12 are white and all odd levels on lane 13 are black. The ant turns north on white and west on black, gaining one level per move forever. This example also violates the [stronger bound](../Speed640/README.md) if its heading hypothesis is dropped.
 
 To verify the certificate with JDK 21, run `javac Check.java` and then `java -Xmx128m Check witness240.txt` in this directory. Only Check.java, medium.txt and witness240.txt are needed for this check.
 
-Any indefinitely repeating forward crossing on this substrate, advancing D in u and zero in w per block of L turns, satisfies **64 L >= 240 D**. This gives the following necessary lengths.
+Assume vertical headings at even u and horizontal headings at odd u. Any indefinitely repeating block of L moves into this fresh substrate that advances by D > 0 in u satisfies **64 L >= 240 D**, with no restriction on the net change in w. The table gives necessary lengths under this heading assumption.
 
 | Forward shift D | Minimum possible length according to the bound |
 | ---: | ---: |
@@ -19,7 +23,7 @@ Any indefinitely repeating forward crossing on this substrate, advancing D in u 
 
 There is no claim of attainability. This does not rule out longer crossings or establish a fourteenth return.
 
-The argument works even for a nonperiodic walk. Begin with the first arrival at an even longitudinal level from the level immediately below, when all cells at or ahead of the new level still have the specified substrate colours. The board behind it is arbitrary. Over the next n levels of fresh substrate the first arrival at distance n takes at least 240(n - 21)/64 moves. For a finite region we require that all intervening new levels have the substrate colours before the walk reaches them.
+The argument works even for a nonperiodic walk. Assume vertical headings at even u and horizontal headings at odd u. Begin with the first northward arrival at an even longitudinal level from the level immediately below, when all cells at or ahead of the new level still have the specified substrate colours. The board behind it is arbitrary. Over the next n levels of fresh substrate the first arrival at distance n takes at least 240(n - 21)/64 moves. For a finite region we require that all intervening new levels have the substrate colours before the walk reaches them.
 
 ### Finite certificate
 
@@ -27,7 +31,7 @@ At an even record level u the ant faces north. Write r = (u mod 64)/2 and j = cl
 
 $$64t + H' \ge 240 K + H.$$
 
-All transitions start at records. Iterate this inequality while the next chosen level lies at or before the goal. Less than 12 levels are left over. The H terms telescope with loss at most 2,400, giving the finite bound above. For indefinite periodic progress, take more and more complete repetitions. The bounded loss and the bounded fluctuations within a block vanish on division by the repetition count. This gives the claimed inequality for L and D.
+All transitions start at records. Iterate this inequality while the next chosen level lies at or before the goal. Less than 12 levels are left over. The H terms telescope with loss at most 2,400, giving the finite bound above. For indefinite periodic progress, start at a fresh even record in the repeating part. After m repetitions from that phase the ant has reached distance mD in u in at most mL moves, whatever its change in w. Divide the finite bound by m and let m grow. This gives the claimed inequality for L and D.
 
 ### Why the verifier covers every history
 
