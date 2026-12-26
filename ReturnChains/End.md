@@ -53,3 +53,10 @@ Here is the reasoning behind the eliminations.
 4. Repeat until stable. The program uses the window $-200\le w\le242$. Outside neighbours are allowed in the first-turn test. Components touching the boundary are retained in the height test. On each side the boundary and its adjacent inner row are all white, remain available, and permit a two-step walk along the boundary changing u by either +2 or -2. Thus any excursion outside can be replaced in the projected graph by a path between its boundary residues. A crossing leaving the window must therefore belong inside it to a boundary component. No preservation of the replaced excursion's displacement is needed because those components are exempt.
 
 The table lists exclusions only. Surviving vertices do not establish a feasible trajectory. A new crossing could avoid the central lanes, have displacement divisible by 64, or fall outside the periodic model.
+
+
+### How much of a finite crossing suffices?
+
+A sufficient condition is $64/m$ consecutive complete copies of the same block with the same entry heading and displacement $(D,0)$ per copy, provided the first reads specified below still see the undisturbed 64-periodic substrate. Count complete copies in the periodic middle, excluding any disturbed ends. For $m=2$, the 32 copies give 16 copies of the doubled block used above.
+
+For each occupied class $(u\bmod |D|,w)$ in one block, choose the read furthest in the direction of travel (largest $u$ for positive $D$, smallest for negative $D$), breaking ties by earliest time. Its translate in each copy is a first read within the repeated segment. An earlier copy could reach the same square only from a position still further forward in the reference block. Assume these selected squares have their substrate colours at the start of the segment. The identical turns then witness all $64/m$ residues modulo 64 in the corresponding class modulo $m$. This supplies the first-read test. The closed walk and height tests use only one projected period. This is a sufficient length, with no claim of minimality.
