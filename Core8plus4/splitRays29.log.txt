@@ -1,0 +1,11 @@
+500 processed
+1000 processed
+1500 processed
+2000 processed
+2500 processed
+3000 processed
+3500 processed
+4000 processed
+Complete 4095
+k=12 bases=4095 early=7121865 rays=90090 plain=90052 once=27 twice=11 thrice=0
+Passed: 4095 bases, 7121865 finite additions, 90090 infinite rays.

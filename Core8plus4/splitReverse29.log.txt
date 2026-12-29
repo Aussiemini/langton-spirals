@@ -1,0 +1,26 @@
+start 1 cut 324 nfixed 67 r 21 21:52:03.951603600
+start 2 cut 949 nfixed 133 r 21 21:52:03.951603600
+start 3 cut 949 nfixed 133 r 21 21:52:03.951603600
+start 4 cut 373 nfixed 72 r 21 21:52:03.951603600
+start 0 cut 949 nfixed 133 r 21 21:52:03.951603600
+result 4 373 part 1 thirteen 1 changed13 0 trials 524288 steps 3443498752 worst 158208 min 13 mask 1059665 time 373 hits 0 21:52:22.665038300
+result 1 324 part 1 thirteen 1 changed13 0 trials 524288 steps 3502115840 worst 201216 min 13 mask 281425 time 324 hits 0 21:52:23.149847200
+result 1 324 part 0 thirteen 0 changed13 0 trials 524288 steps 3567197696 worst 167680 min 16 mask 281424 time 328 hits 0 21:52:23.278167200
+result 4 373 part 0 thirteen 0 changed13 0 trials 524288 steps 3573333248 worst 153856 min 16 mask 1059664 time 377 hits 0 21:52:23.560801500
+result 2 949 part 1 thirteen 1 changed13 0 trials 524288 steps 3836564480 worst 172800 min 13 mask 23873 time 949 hits 0 21:52:24.858386900
+result 0 949 part 1 thirteen 1 changed13 0 trials 524288 steps 3866834432 worst 187904 min 13 mask 23873 time 949 hits 0 21:52:24.920301100
+result 3 949 part 1 thirteen 1 changed13 0 trials 524288 steps 3925448192 worst 167680 min 13 mask 23873 time 949 hits 0 21:52:25.347601600
+result 2 949 part 0 thirteen 0 changed13 0 trials 524288 steps 4057210624 worst 151296 min 49 mask 23936 time 964 hits 0 21:52:25.894199600
+result 0 949 part 0 thirteen 0 changed13 0 trials 524288 steps 4109977856 worst 229376 min 49 mask 23936 time 964 hits 0 21:52:26.201564500
+result 3 949 part 0 thirteen 0 changed13 0 trials 524288 steps 4165475328 worst 163328 min 49 mask 23936 time 964 hits 0 21:52:26.354766700
+result 1 324 part 2 thirteen 0 changed13 0 trials 524288 steps 3549315328 worst 144128 min 19 mask 280658 time 324 hits 0 21:52:41.566821
+result 4 373 part 2 thirteen 0 changed13 0 trials 524288 steps 3522189312 worst 174080 min 19 mask 1058898 time 373 hits 0 21:52:43.039900200
+result 1 324 part 3 thirteen 0 changed13 0 trials 524288 steps 3459089408 worst 205312 min 16 mask 280659 time 320 hits 0 21:52:43.153203600
+result 0 949 part 2 thirteen 0 changed13 0 trials 524288 steps 3995176448 worst 169984 min 62 mask 23874 time 760 hits 0 21:52:43.241699100
+result 2 949 part 2 thirteen 0 changed13 0 trials 524288 steps 3945774336 worst 188928 min 62 mask 23874 time 760 hits 0 21:52:43.465759100
+result 4 373 part 3 thirteen 0 changed13 0 trials 524288 steps 3415022080 worst 150784 min 16 mask 1058899 time 369 hits 0 21:52:43.848218800
+result 3 949 part 2 thirteen 0 changed13 0 trials 524288 steps 4050235392 worst 194816 min 62 mask 23874 time 760 hits 0 21:52:44.653812
+result 0 949 part 3 thirteen 0 changed13 0 trials 524288 steps 4253564672 worst 187392 min 49 mask 24519 time 787 hits 0 21:52:47.337254900
+result 2 949 part 3 thirteen 0 changed13 0 trials 524288 steps 4213455104 worst 196864 min 49 mask 24519 time 787 hits 0 21:52:48.267761300
+result 3 949 part 3 thirteen 0 changed13 0 trials 524288 steps 4293284096 worst 208384 min 49 mask 24519 time 787 hits 0 21:52:49.549261600
+complete
