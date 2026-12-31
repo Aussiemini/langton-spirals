@@ -1,0 +1,27 @@
+lengths 8 0 extra 0 assignments 1 pass 1
+lengths 29 61 extra 12 assignments 4096 pass 1
+lengths 0 4 extra 4 assignments 16 pass 1
+remaining white [(5, -5), (6, -7), (6, -4), (6, -3), (6, -2), (7, -2), (8, -3)]
+remaining black [(7, -3), (8, -2)]
+remaining white []
+remaining black [(8, -4), (8, -3), (9, -4)]
+lengths 12 12 extra 2 assignments 4 pass 1
+12-step input {(-1, -1): False, (0, -1): False} output [(-1, 1), (-1, 2), (0, 1), (0, 2)]
+rejected different exits
+rejected incompatible shared site
+checked B 0 13 1813 2782 3730 3758
+checked B 1 16 1813 2782 3730 3758
+checked B 4 15 1806 2775 3723 3751
+checked B 5 18 1806 2775 3723 3751
+checked B 8 15 1801 2770 3718 3746
+checked B 9 18 1801 2770 3718 3746
+checked B 12 17 1794 2763 3711 3739
+checked B 13 20 1794 2763 3711 3739
+checked H 0 13 1821 2854 3770 3798
+checked H 1 16 1821 2854 3770 3798
+checked H 2 18 1809 2842 3758 3786
+checked H 3 21 1809 2842 3758 3786
+checked H 8 15 1809 2842 3758 3786
+checked H 9 18 1809 2842 3758 3786
+checked H 10 20 1797 2830 3746 3774
+checked H 11 23 1797 2830 3746 3774

@@ -1,0 +1,11 @@
+lengths 8 0 extra 0 assignments 1 pass 1
+lengths 29 61 extra 12 assignments 4096 pass 1
+lengths 0 4 extra 4 assignments 16 pass 1
+remaining white [(5, -5), (6, -7), (6, -4), (6, -3), (6, -2), (7, -2), (8, -3)]
+remaining black [(7, -3), (8, -2)]
+remaining white []
+remaining black [(8, -4), (8, -3), (9, -4)]
+lengths 12 12 extra 2 assignments 4 pass 1
+12-step input {(-1, -1): False, (0, -1): False} output [(-1, 1), (-1, 2), (0, 1), (0, 2)]
+rejected different exits
+rejected incompatible shared site

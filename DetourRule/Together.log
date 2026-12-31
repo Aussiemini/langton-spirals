@@ -1,0 +1,45 @@
+lengths 8 0 extra 0 assignments 1 pass 1
+lengths 29 61 extra 12 assignments 4096 pass 1
+lengths 0 4 extra 4 assignments 16 pass 1
+remaining white [(5, -5), (6, -7), (6, -4), (6, -3), (6, -2), (7, -2), (8, -3)]
+remaining black [(7, -3), (8, -2)]
+remaining white []
+remaining black [(8, -4), (8, -3), (9, -4)]
+lengths 12 12 extra 2 assignments 4 pass 1
+12-step input {(-1, -1): False, (0, -1): False} output [(-1, 1), (-1, 2), (0, 1), (0, 2)]
+rejected different exits
+rejected incompatible shared site
+checked B 0 13 1813 2782 3730 3758
+checked B 1 16 1813 2782 3730 3758
+checked B 4 15 1806 2775 3723 3751
+checked B 5 18 1806 2775 3723 3751
+checked B 8 15 1801 2770 3718 3746
+checked B 9 18 1801 2770 3718 3746
+checked B 12 17 1794 2763 3711 3739
+checked B 13 20 1794 2763 3711 3739
+checked H 0 13 1821 2854 3770 3798
+checked H 1 16 1821 2854 3770 3798
+checked H 2 18 1809 2842 3758 3786
+checked H 3 21 1809 2842 3758 3786
+checked H 8 15 1809 2842 3758 3786
+checked H 9 18 1809 2842 3758 3786
+checked H 10 20 1797 2830 3746 3774
+checked H 11 23 1797 2830 3746 3774
+BX step 23401 radius 46 gaps []
+Plan (copies, growth, connector length) [(6, 1, 65), (5, 1, 129), (7, 1, 172), (16, 2, 69), (6, 1, 85), (9, 1, 60), (7, 1, 85), (7, 1, 172), (5, 1, 142), (8, 1, 79), (16, 2, 181), (7, 1, 34), (9, 1, 159), (8, 1, 80)]
+Max visits 12 origin 9 columns 2 and 3 at y=43 2 3
+local transfer B 0 3017 4046
+BY step 23429 radius 46 gaps []
+Plan (copies, growth, connector length) [(6, 1, 65), (5, 1, 129), (7, 1, 172), (16, 2, 69), (6, 1, 85), (9, 1, 60), (7, 1, 85), (7, 1, 172), (5, 1, 142), (8, 1, 79), (16, 2, 181), (7, 1, 34), (9, 1, 159), (8, 1, 80)]
+Max visits 12 origin 9 columns 2 and 3 at y=43 2 3
+local transfer B 1 3041 4074
+permanent pair B 3730 3758
+HX step 23421 radius 46 gaps []
+Plan (copies, growth, connector length) [(6, 1, 65), (5, 1, 161), (7, 1, 172), (16, 2, 69), (6, 1, 85), (9, 1, 60), (7, 1, 85), (7, 1, 172), (6, 1, 78), (8, 1, 79), (16, 2, 181), (7, 1, 34), (9, 1, 159), (8, 1, 80)]
+Max visits 12 origin 9 columns 2 and 3 at y=43 7 9
+local transfer H 0 3057 4066
+HY step 23449 radius 46 gaps []
+Plan (copies, growth, connector length) [(6, 1, 65), (5, 1, 161), (7, 1, 172), (16, 2, 69), (6, 1, 85), (9, 1, 60), (7, 1, 85), (7, 1, 172), (6, 1, 78), (8, 1, 79), (16, 2, 181), (7, 1, 34), (9, 1, 159), (8, 1, 80)]
+Max visits 12 origin 9 columns 2 and 3 at y=43 7 9
+local transfer H 1 3081 4094
+permanent pair H 3770 3798
