@@ -1,0 +1,12 @@
+corner split verified
+verified 0 2990 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 62426 162351
+verified 2 2990 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 9311 122333
+verified 3 2990 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 67320 240369
+verified 1 1308 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 387463 171472
+verified 0 3997 [9] 35282 160694
+verified 2 3997 [9] 32845 177892
+verified 3 3997 [9] 32001 134651
+verified 4 2990 [0] 6061575 253487
+verified 4 2990 [9] 44558 129336
+verified 4 1365 [1, 2, 3, 4, 5, 6, 7, 8] 3352778 238545
+all saved line-search witnesses passed

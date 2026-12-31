@@ -1,0 +1,35 @@
+Detour30High.log 9 2600 86487
+Detour30High.log 8 134550 156970
+Detour30High.log 7 2368080 210450
+Detour30Family.log 6 2528988 196513
+Detour30Family.log 5 5810112 192407
+Detour30Family.log 4 6910596 228813
+Detour30Family.log 3 4281816 216451
+Detour30Family.log 2 1330956 152121
+Detour30Family.log 1 186624 131425
+Detour30Family.log 0 8826 107442
+Detour30Base.log 6 252252 145032
+Detour30Base.log 5 432432 162431
+Detour30Base.log 4 378378 122505
+Detour30Base.log 3 168168 139994
+Detour30Base.log 2 36036 205500
+Detour30Base.log 1 3276 69376
+Detour30Base.log 0 91 20483
+Detour30Three.log 6 784392 171704
+Detour30Three.log 5 2017386 185147
+Detour30Three.log 4 2684682 188950
+Detour30Three.log 3 1873872 179811
+Detour30Three.log 2 664092 143413
+Detour30Three.log 1 108108 143265
+Detour30Three.log 0 6097 93735
+Detour30Pairs.log 6 840000 194284
+Detour30Pairs.log 5 2018016 230774
+Detour30Pairs.log 4 2486484 188579
+Detour30Pairs.log 3 1585584 190057
+Detour30Pairs.log 2 504504 164667
+Detour30Pairs.log 1 72072 120043
+Detour30Pairs.log 0 3458 82794
+Detour30Five.log 6 1993320 213403
+Distinct 42475848 highways 42475847 exception 1
+E step 54241 radius 66 gaps [(-3, 3), (-2, 9)]
+Plan (copies, growth, connector length) [(11, 1, 65), (25, 2, 181), (26, 2, 69), (11, 1, 85), (14, 1, 60), (12, 1, 85), (12, 1, 172), (27, 2, 69), (26, 2, 181), (12, 1, 34), (14, 1, 159), (13, 1, 80)]

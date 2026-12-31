@@ -1,0 +1,7 @@
+All eight one-move cases passed
+Legal words by length 0 through 16 [1, 2, 4, 8, 16, 28, 50, 88, 154, 262, 448, 764, 1300, 2186, 3680, 6192, 10412]
+A passed every step through 1500
+M passed every step through 1500
+O1 passed every step through 1500
+O2 passed every step through 1500
+O3 passed every step through 1500
