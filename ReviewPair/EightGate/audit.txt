@@ -1,0 +1,4 @@
+counts 1365 1437588 61282786
+furthest coordinate 195
+latest sampled onset (306104, [(-10, -4), (-6, -6), (-5, -1), (-4, -2), (-3, -2), (-3, 1), (-14, -2), (-13, -4), (-13, -3), (-12, -8), (16, 4), (25, 15)], (-2+2j))
+Independent first-contact counts agree for all 60 slots.
